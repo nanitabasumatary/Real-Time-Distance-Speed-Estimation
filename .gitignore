@@ -1,0 +1,29 @@
+# Python virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated media and output artifacts
+Output ss/
+output21.mp4
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.log
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
