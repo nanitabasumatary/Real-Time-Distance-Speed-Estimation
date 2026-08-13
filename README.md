@@ -146,5 +146,3 @@ If the camera does not open on Windows, check Settings > Privacy & security > Ca
 
 
 ---
-
-If any Windows-specific problems are encountered (execution policy, camera permission issues, or cv2 import errors), share the exact error message and the current shell (PowerShell/Command Prompt) and assistance can be provided with targeted steps.
